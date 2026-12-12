@@ -10,19 +10,19 @@ class GitPorter < Formula
     depends_on arch: :arm64
     depends_on macos: :sonoma
     on_arm do
-      url "https://github.com/kitten/git-porter/releases/download/v0.2.0/git-porter-0.2.0-macos-arm64.tar.gz"
-      sha256 "f37cf01601c113603f69a51a405a83d4bb4f9577c64a81f33f17c4888e162758"
+      url "https://github.com/kitten/git-porter/releases/download/v0.2.1/git-porter-0.2.1-macos-arm64.tar.gz"
+      sha256 "3efd9d65ff1bc70d5845cefb94ca96e8a6e8c6cc5c4b22ae2c2321b0a5ef8dd6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kitten/git-porter/releases/download/v0.2.0/git-porter-0.2.0-linux-arm64.tar.gz"
-      sha256 "a87b450fe1622fa1c920779cfbbdaa6ad6a0996817080f8da00f98d22b933fdb"
+      url "https://github.com/kitten/git-porter/releases/download/v0.2.1/git-porter-0.2.1-linux-arm64.tar.gz"
+      sha256 "d241a3c962fff1550819416a33a9f69c126f2e56191bfc60b627a2a0979d29c8"
     end
     on_intel do
-      url "https://github.com/kitten/git-porter/releases/download/v0.2.0/git-porter-0.2.0-linux-x86_64.tar.gz"
-      sha256 "d2b3e02bedb5f977858adec5a6831fc249b1a3a75e76272fa79c613680789ffe"
+      url "https://github.com/kitten/git-porter/releases/download/v0.2.1/git-porter-0.2.1-linux-x86_64.tar.gz"
+      sha256 "649a65b81ac2167f30cdac36c67d9381aa68b256a6d08d713df0377a7200c352"
     end
   end
 
